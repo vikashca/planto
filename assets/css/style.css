@@ -729,35 +729,42 @@ height: auto !important;
   line-height: 1.6;
   font-weight: 400;
 }
-.reviews-card .stars {
+.reviews-card .stars,
+.banner-customer-reviews .stars {
   display: flex;
   align-items: center;
   gap: 3px;
 }
 
-.reviews-card .stars .s-full {
+.reviews-card .stars .s-full,
+.banner-customer-reviews .s-full {
   width: 16px;
   height: 16px;
   position: relative;
 }
-.reviews-card .stars .s-full svg {
+.reviews-card .stars .s-full svg
+.banner-customer-reviews .s-full svg {
   display: block;
 }
 
-.reviews-card .stars .s-half {
+.reviews-card .stars .s-half ,
+.banner-customer-reviews .stars .s-half{
   width: 16px;
   height: 16px;
   position: relative;
   display: inline-block;
+  margin-top: 10px;
 }
 
-.reviews-card .stars .s-half .bg {
+.reviews-card .stars .s-half .bg,
+.banner-customer-reviews .s-half .bg {
   position: absolute;
   top: 0;
   left: 0;
 }
 
-.reviews-card .stars .s-half .fg {
+.reviews-card .stars .s-half .fg,
+.banner-customer-reviews .s-half .fg {
   position: absolute;
   top: 0;
   left: 0;
@@ -1298,7 +1305,7 @@ shark-icon-container {
   }
   .slide-image-wrap {
     width: 100%;
-    display: block;
+    /* display: block; */
     max-width: 100%;
   }
   .slide-counter {
@@ -1306,6 +1313,13 @@ shark-icon-container {
   }
   .slider-section .slick-dotted.slick-slider {
     margin-bottom: 0;
+  }
+  .slide-image-wrap img{
+        margin-bottom: -50px;
+        height: auto;
+  }
+  .slide-image-wrap{
+    margin-top: -100px;
   }
 }
 
