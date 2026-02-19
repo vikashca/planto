@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planto</title>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images//favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images//favicon-16x16.png">
+    <link rel="manifest" href="assets/images/site.webmanifest">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/slick-theme.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!---------------header Start ------------------->
+
+    <header>
+
+        <nav class="navbar navbar-expand-lg header-sticky  w-100 top-0">
+            <div class="container px-0">
+                <a class="navbar-brand" href="#">
+                <img src="assets/images/logo.svg" alt="logo"/>
+            </a>
+               
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav desktop-nav mx-auto gap-lg-3 gap-2 py-3 py-lg-0">
+                        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Plant Types</a>
+                            <ul class="dropdown-menu custom-dropdown">
+                                <li><a class="dropdown-item" href="#">Indoor Plants</a></li>
+                                <li><a class="dropdown-item" href="#">Outdoor Plants</a></li>
+                                <li><a class="dropdown-item" href="#">Succulents</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="#">More</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                    </ul>
+                    <div class="navbar-icons d-flex align-items-center gap-3 ms-lg-3">
+                        <a href="#"><img src="assets/images/search.svg" alt="search-icon"/></a>
+                        <a href="#"><img src="assets/images/bag.svg" alt="bag-icon"/></a>
+                        <a href="javascript:void(0)" class="menu-btn"><img src="assets/images/hm-menu.svg" alt="menu-icon"/></a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+    </header>
+
+    <div class="mobile-menu">
+        <div class="close-menu">
+            <span></span>
+            <span></span>
+        </div>
+       <ul class="navbar-nav mx-auto gap-lg-3 gap-2 py-3 py-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Plant Types</a>
+                <ul class="dropdown-menu custom-dropdown">
+                    <li><a class="dropdown-item" href="#">Indoor Plants</a></li>
+                    <li><a class="dropdown-item" href="#">Outdoor Plants</a></li>
+                    <li><a class="dropdown-item" href="#">Succulents</a></li>
+                </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">More</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- ══════════════ Hero Section ══════════════ -->
+
+    <section class="banner-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-12 col-lg-8">
+                    <div class="banner-content">
+                        <h1 class="banner-title">Breath Natural</h1>
+                        <p class="banner-subtext">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                            eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        <div class="d-flex align-items-center gap-3">
+                            <a href="#" class="btn custom-btn"><span>Explore</span></a>
+                            <div class="d-flex align-items-center">
+                                <a href="" class="video-play">
+
+                                    <svg width="20" height="21" viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17.8062 7.83215C19.8568 8.97662 19.8568 11.9269 17.8062 13.0714L4.46204 20.5189C2.46235 21.6349 8.47894e-07 20.1893 9.47995e-07 17.8992L1.59907e-06 3.00433C1.69917e-06 0.714289 2.46235 -0.731338 4.46203 0.384696L17.8062 7.83215Z" fill="white" fill-opacity="0.75"/>
+                                    </svg>
+
+                                </a>
+                                <span class="live-text">Live Demo...</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="banner-customer-reviews">
+                        <div class="reviews-header">
+                            <div class="avatar">
+                                <img src="assets/images/profile.png" alt="profile-avatar">
+                            </div>
+                            <div>
+                                <div class="name">Maln Josi</div>
+                                <div class="stars">
+                                    <!-- 4 full stars -->
+                                    <span class="s-full">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                            <polygon
+                                                points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                        </svg>
+                                    </span>
+                                    <span class="s-full">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                            <polygon
+                                                points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                        </svg>
+                                    </span>
+                                    <span class="s-full">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                            <polygon
+                                                points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                        </svg>
+                                    </span>
+                                    <span class="s-full">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                            <polygon
+                                                points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                        </svg>
+                                    </span>
+                                    <!-- 1 half star -->
+                                    <span class="s-half">
+                                        <!-- grey bg -->
+                                        <svg class="bg" width="16" height="16" viewBox="0 0 24 24" fill="#3d4d3d">
+                                            <polygon
+                                                points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                        </svg>
+                                        <!-- gold fg, clipped left half -->
+                                        <svg class="fg" width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                            <polygon
+                                                points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                        </svg>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt...
+                        </p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="banner-card plant-slider">
+                        <div class="plant-item-slide">
+                            <div class="banner-item-card">
+                                <div class="banner-card-img">
+                                    <img src="assets/images/calathea-plant-1.png" alt="plant-image" class="img-fluid">
+                                </div>
+                                <div class="banner-card-info">
+                                    <p class="card-desc">Trendy House Plant</p>
+                                    <h5 class="card-title">Trendy Plants</h5>
+                                    <a href="" class="btn custom-btn"><span>Buy Now</span></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="plant-item-slide">
+                            <div class="banner-item-card">
+                                <div class="banner-card-img">
+                                    <img src="assets/images/calathea-plant-1.png" alt="plant-image" class="img-fluid">
+                                </div>
+                                <div class="banner-card-info">
+                                    <p class="card-desc">Trendy House Plant</p>
+                                    <h5 class="card-title">Trendy Plants</h5>
+                                    <a href="" class="btn custom-btn"><span>Buy Now</span></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="plant-item-slide">
+                            <div class="banner-item-card">
+                                <div class="banner-card-img">
+                                    <img src="assets/images/calathea-plant-1.png" alt="plant-image" class="img-fluid">
+                                </div>
+                                <div class="banner-card-info">
+                                    <p class="card-desc">Trendy House Plant</p>
+                                    <h5 class="card-title">Trendy Plants</h5>
+                                    <a href="" class="btn custom-btn"><span>Buy Now</span></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="plant-item-slide">
+                            <div class="banner-item-card">
+                                <div class="banner-card-img">
+                                    <img src="assets/images/calathea-plant-1.png" alt="plant-image" class="img-fluid">
+                                </div>
+                                <div class="banner-card-info">
+                                    <p class="card-desc">Trendy House Plant</p>
+                                    <h5 class="card-title">Trendy Plants</h5>
+                                    <a href="" class="btn custom-btn">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 mt-5 mb-4">
+                    <h1 class="section-title text-center">
+                        Our Trendy plants
+                    </h1>
+                </div>
+            </div>
+
+            <div class="row trendy-plants-row">
+                <div class="col-12 mt-140">
+                    <div class="trendy-plants-card">
+                        <div class="plant-img">
+                            <img src="assets/images/plant-img-1.png" alt="" class="img-fluid">
+                        </div>
+                        <div class="plant-info">
+                            <h1 class="plant-title">Trendy Plants</h1>
+                            <p class="plant-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                                eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
+                            <h4 class="plant-price">Rs. 599/-</h4>
+                            <div class="d-flex align-items-center gap-20">
+                                <a href="" class="btn custom-btn"><span>Buy Now</span></a>
+                                <a href="#" class="btn btn-green">
+                                    <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M3.75 7.5L7.5 2.5H22.5L26.25 7.5M3.75 7.5V25C3.75 25.663 4.01339 26.2989 4.48223 26.7678C4.95107 27.2366 5.58696 27.5 6.25 27.5H23.75C24.413 27.5 25.0489 27.2366 25.5178 26.7678C25.9866 26.2989 26.25 25.663 26.25 25V7.5M3.75 7.5H26.25M20 12.5C20 13.8261 19.4732 15.0979 18.5355 16.0355C17.5979 16.9732 16.3261 17.5 15 17.5C13.6739 17.5 12.4021 16.9732 11.4645 16.0355C10.5268 15.0979 10 13.8261 10 12.5" stroke="white" stroke-opacity="0.75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 mt-140">
+                    <div class="trendy-plants-card">
+                        <div class="plant-img">
+                            <img src="assets/images/plant-img-2.png" alt="" class="img-fluid">
+                        </div>
+                        <div class="plant-info">
+                            <h1 class="plant-title">Trendy Plants</h1>
+                            <p class="plant-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                                eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
+                            <h4 class="plant-price">Rs. 599/-</h4>
+                            <div class="d-flex align-items-center gap-20">
+                                <a href="" class="btn custom-btn"><span>Buy Now</span></a>
+                                <a href="#" class="btn btn-green">
+                                    <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M3.75 7.5L7.5 2.5H22.5L26.25 7.5M3.75 7.5V25C3.75 25.663 4.01339 26.2989 4.48223 26.7678C4.95107 27.2366 5.58696 27.5 6.25 27.5H23.75C24.413 27.5 25.0489 27.2366 25.5178 26.7678C25.9866 26.2989 26.25 25.663 26.25 25V7.5M3.75 7.5H26.25M20 12.5C20 13.8261 19.4732 15.0979 18.5355 16.0355C17.5979 16.9732 16.3261 17.5 15 17.5C13.6739 17.5 12.4021 16.9732 11.4645 16.0355C10.5268 15.0979 10 13.8261 10 12.5" stroke="white" stroke-opacity="0.75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="top-selling-section background-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 mb-4">
+                    <h2 class="section-title text-center">Top Selling Plants</h2>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="assets/images/calathea-plant-1.png" alt="product-1">
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Calathea plant</h5>
+                            <p class="product-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+                            <div class="product-bottom">
+                                <p class="product-price">Rs. 309/-</p>
+                                <a href="#" class="btn btn-green">
+                                    <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M3.75 7.5L7.5 2.5H22.5L26.25 7.5M3.75 7.5V25C3.75 25.663 4.01339 26.2989 4.48223 26.7678C4.95107 27.2366 5.58696 27.5 6.25 27.5H23.75C24.413 27.5 25.0489 27.2366 25.5178 26.7678C25.9866 26.2989 26.25 25.663 26.25 25V7.5M3.75 7.5H26.25M20 12.5C20 13.8261 19.4732 15.0979 18.5355 16.0355C17.5979 16.9732 16.3261 17.5 15 17.5C13.6739 17.5 12.4021 16.9732 11.4645 16.0355C10.5268 15.0979 10 13.8261 10 12.5" stroke="white" stroke-opacity="0.75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="assets/images/calathea-plant-2.png" alt="product-1">
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Calathea plant</h5>
+                            <p class="product-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+                            <div class="product-bottom">
+                                <p class="product-price">Rs. 309/-</p>
+                                <a href="#" class="btn btn-green">
+                                    <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M3.75 7.5L7.5 2.5H22.5L26.25 7.5M3.75 7.5V25C3.75 25.663 4.01339 26.2989 4.48223 26.7678C4.95107 27.2366 5.58696 27.5 6.25 27.5H23.75C24.413 27.5 25.0489 27.2366 25.5178 26.7678C25.9866 26.2989 26.25 25.663 26.25 25V7.5M3.75 7.5H26.25M20 12.5C20 13.8261 19.4732 15.0979 18.5355 16.0355C17.5979 16.9732 16.3261 17.5 15 17.5C13.6739 17.5 12.4021 16.9732 11.4645 16.0355C10.5268 15.0979 10 13.8261 10 12.5" stroke="white" stroke-opacity="0.75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="assets/images/calathea-plant-3.png" alt="product-1">
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Calathea plant</h5>
+                            <p class="product-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+                            <div class="product-bottom">
+                                <p class="product-price">Rs. 309/-</p>
+                                <a href="#" class="btn btn-green">
+                                    <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M3.75 7.5L7.5 2.5H22.5L26.25 7.5M3.75 7.5V25C3.75 25.663 4.01339 26.2989 4.48223 26.7678C4.95107 27.2366 5.58696 27.5 6.25 27.5H23.75C24.413 27.5 25.0489 27.2366 25.5178 26.7678C25.9866 26.2989 26.25 25.663 26.25 25V7.5M3.75 7.5H26.25M20 12.5C20 13.8261 19.4732 15.0979 18.5355 16.0355C17.5979 16.9732 16.3261 17.5 15 17.5C13.6739 17.5 12.4021 16.9732 11.4645 16.0355C10.5268 15.0979 10 13.8261 10 12.5" stroke="white" stroke-opacity="0.75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="assets/images/calathea-plant-4.png" alt="product-1">
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Calathea plant</h5>
+                            <p class="product-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+                            <div class="product-bottom">
+                                <p class="product-price">Rs. 309/-</p>
+                                <a href="#" class="btn btn-green">
+                                    <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M3.75 7.5L7.5 2.5H22.5L26.25 7.5M3.75 7.5V25C3.75 25.663 4.01339 26.2989 4.48223 26.7678C4.95107 27.2366 5.58696 27.5 6.25 27.5H23.75C24.413 27.5 25.0489 27.2366 25.5178 26.7678C25.9866 26.2989 26.25 25.663 26.25 25V7.5M3.75 7.5H26.25M20 12.5C20 13.8261 19.4732 15.0979 18.5355 16.0355C17.5979 16.9732 16.3261 17.5 15 17.5C13.6739 17.5 12.4021 16.9732 11.4645 16.0355C10.5268 15.0979 10 13.8261 10 12.5" stroke="white" stroke-opacity="0.75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="assets/images/calathea-plant-5.png" alt="product-1">
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Calathea plant</h5>
+                            <p class="product-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+                            <div class="product-bottom">
+                                <p class="product-price">Rs. 309/-</p>
+                                <a href="#" class="btn btn-green">
+                                    <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M3.75 7.5L7.5 2.5H22.5L26.25 7.5M3.75 7.5V25C3.75 25.663 4.01339 26.2989 4.48223 26.7678C4.95107 27.2366 5.58696 27.5 6.25 27.5H23.75C24.413 27.5 25.0489 27.2366 25.5178 26.7678C25.9866 26.2989 26.25 25.663 26.25 25V7.5M3.75 7.5H26.25M20 12.5C20 13.8261 19.4732 15.0979 18.5355 16.0355C17.5979 16.9732 16.3261 17.5 15 17.5C13.6739 17.5 12.4021 16.9732 11.4645 16.0355C10.5268 15.0979 10 13.8261 10 12.5" stroke="white" stroke-opacity="0.75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="assets/images/calathea-plant-6.png" alt="product-1">
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Calathea plant</h5>
+                            <p class="product-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+                            <div class="product-bottom">
+                                <p class="product-price">Rs. 309/-</p>
+                                <a href="#" class="btn btn-green">
+                                    <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M3.75 7.5L7.5 2.5H22.5L26.25 7.5M3.75 7.5V25C3.75 25.663 4.01339 26.2989 4.48223 26.7678C4.95107 27.2366 5.58696 27.5 6.25 27.5H23.75C24.413 27.5 25.0489 27.2366 25.5178 26.7678C25.9866 26.2989 26.25 25.663 26.25 25V7.5M3.75 7.5H26.25M20 12.5C20 13.8261 19.4732 15.0979 18.5355 16.0355C17.5979 16.9732 16.3261 17.5 15 17.5C13.6739 17.5 12.4021 16.9732 11.4645 16.0355C10.5268 15.0979 10 13.8261 10 12.5" stroke="white" stroke-opacity="0.75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="review-section background-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="section-title text-center">What Our Customers Say</h2>
+                </div>
+
+                <div class="col-12">
+                    <div class="reviews-card-wrapper">
+                        <div class="reviews-card">
+                            <div class="reviews-header">
+                                <div class="avatar">
+                                    <img src="assets/images/profile.png" alt="profile-avatar">
+                                </div>
+                                <div>
+                                    <div class="name">Maln Josi</div>
+                                    <div class="stars">
+                                        <!-- 4 full stars -->
+                                        <span class="s-full">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                        </span>
+                                        <span class="s-full">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                        </span>
+                                        <span class="s-full">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                        </span>
+                                        <span class="s-full">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                        </span>
+                                        <!-- 1 half star -->
+                                        <span class="s-half">
+                                            <!-- grey bg -->
+                                            <svg class="bg" width="16" height="16" viewBox="0 0 24 24" fill="#3d4d3d">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                            <!-- gold fg, clipped left half -->
+                                            <svg class="fg" width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                tempor
+                                incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,</p>
+                        </div>
+                        <div class="reviews-card">
+                            <div class="reviews-header">
+                                <div class="avatar">
+                                    <img src="assets/images/profile.png" alt="profile-avatar">
+                                </div>
+                                <div>
+                                    <div class="name">Maln Josi</div>
+                                    <div class="stars">
+                                        <!-- 4 full stars -->
+                                        <span class="s-full">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                        </span>
+                                        <span class="s-full">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                        </span>
+                                        <span class="s-full">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                        </span>
+                                        <span class="s-full">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                        </span>
+                                        <!-- 1 half star -->
+                                        <span class="s-half">
+                                            <!-- grey bg -->
+                                            <svg class="bg" width="16" height="16" viewBox="0 0 24 24" fill="#3d4d3d">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                            <!-- gold fg, clipped left half -->
+                                            <svg class="fg" width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                tempor
+                                incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,</p>
+                        </div>
+
+                        <div class="reviews-card">
+                            <div class="reviews-header">
+                                <div class="avatar">
+                                    <img src="assets/images/profile.png" alt="profile-avatar">
+                                </div>
+                                <div>
+                                    <div class="name">Maln Josi</div>
+                                    <div class="stars">
+                                        <!-- 4 full stars -->
+                                        <span class="s-full">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                        </span>
+                                        <span class="s-full">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                        </span>
+                                        <span class="s-full">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                        </span>
+                                        <span class="s-full">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                        </span>
+                                        <!-- 1 half star -->
+                                        <span class="s-half">
+                                            <!-- grey bg -->
+                                            <svg class="bg" width="16" height="16" viewBox="0 0 24 24" fill="#3d4d3d">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                            <!-- gold fg, clipped left half -->
+                                            <svg class="fg" width="16" height="16" viewBox="0 0 24 24" fill="#FFF84E">
+                                                <polygon
+                                                    points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
+                                            </svg>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                                tempor
+                                incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="background-light slider-bottom-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="section-title text-center">Our Best o2</h2>
+                </div>
+                <div class="col-12">
+                    <div class="slider-section">
+                        <div class="main-slider">
+
+                            <!-- ── SLIDE 1 ── -->
+                            <div>
+                                <div class="slide-card">
+                                    <div class="slide-image-wrap">
+                                        <img src="assets/images/slider-img-1.png" alt="">
+                                    </div>
+
+                                    <div class="slide-content">
+                                        <h2 class="slide-title">We Have Small And Best O2 Plants Collection’s</h2>
+                                        <p class="slide-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                                            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                                        <p class="slide-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                                            sed do eiusmod tempor.</p>
+
+                                        <div class="slide-footer">
+                                            <a href="" class="btn custom-btn"><span>Explore</span></a>
+                                            <div class="d-flex align-items-center gap-3">
+                                                <button class="arrow-btn slick-prev-custom" aria-label="Previous"><img
+                                                src="assets/images/left-arrow.svg" alt=""></button>
+                                                <span class="slide-counter">01/04</span>
+                                                <button class="arrow-btn slick-next-custom" aria-label="Next"><img
+                                                        src="assets/images/right-arrow.svg" alt=""></button>
+                                            </div>
+                                            
+                                        </div>
+                                        
+                                    </div>
+
+                                    
+                                </div>
+                            </div>
+
+                            <!-- ── SLIDE 2 ── -->
+                            <div>
+                                <div class="slide-card">
+                                    <div class="slide-image-wrap">
+                                        <img src="assets/images/slider-img-1.png" alt="">
+                                    </div>
+
+                                    <div class="slide-content">
+                                      
+                                        <h2 class="slide-title">We Have Small And Best O2 Plants Collection’s</h2>
+                                        <p class="slide-desc">Bring nature indoors with our carefully curated succulent
+                                            collection, perfect for any living space and lifestyle.</p>
+                                        <p class="slide-desc">Low maintenance, high impact — ideal for busy modern lives
+                                            seeking a touch of green.</p>
+                                        <div class="slide-footer">
+                                            <a href="" class="btn custom-btn"><span>Explore</span></a>
+                                            <div class="d-flex align-items-center gap-3">
+                                                <button class="arrow-btn slick-prev-custom" aria-label="Previous"><img
+                                                src="assets/images/left-arrow.svg" alt=""></button>
+                                                <span class="slide-counter">02/04</span>
+                                                <button class="arrow-btn slick-next-custom" aria-label="Next"><img
+                                                        src="assets/images/right-arrow.svg" alt=""></button>
+                                            </div>
+                                            
+                                        </div>
+                                    </div>
+
+                                    
+                                </div>
+                            </div>
+
+                            <!-- ── SLIDE 3 ── -->
+                            <div>
+                                <div class="slide-card">
+                                    <div class="slide-image-wrap">
+                                        <img src="assets/images/slider-img-1.png" alt="">
+                                    </div>
+
+                                    <div class="slide-content">
+                                        <h2 class="slide-title">We Have Small And Best O2 Plants Collection’s</h2>
+                                        <p class="slide-desc">Transport your home to the tropics with our stunning palm
+                                            collection — vibrant, lush, and effortlessly elegant.</p>
+                                        <p class="slide-desc">Each plant is carefully nurtured for peak vitality before
+                                            reaching your doorstep.</p>
+                                       <div class="slide-footer">
+                                            <a href="" class="btn custom-btn"><span>Explore</span></a>
+                                            <div class="d-flex align-items-center gap-3">
+                                                <button class="arrow-btn slick-prev-custom" aria-label="Previous"><img
+                                                src="assets/images/left-arrow.svg" alt=""></button>
+                                                <span class="slide-counter">03/04</span>
+                                                <button class="arrow-btn slick-next-custom" aria-label="Next"><img
+                                                        src="assets/images/right-arrow.svg" alt=""></button>
+                                            </div>
+                                            
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- ── SLIDE 4 ── -->
+                            <div>
+                                <div class="slide-card">
+                                    <div class="slide-image-wrap">
+                                        <img src="assets/images/slider-img-1.png" alt="">
+                                    </div>
+
+                                    <div class="slide-content">
+                                        <h2 class="slide-title">We Have Small And Best O2 Plants Collection’s</h2>
+                                        <p class="slide-desc">The snake plant is renowned for its air-purifying
+                                            properties, removing toxins and producing fresh oxygen around the clock.</p>
+                                        <p class="slide-desc">Thrives in low light and minimal watering — the perfect
+                                            plant for every home and office.</p>
+                                       <div class="slide-footer">
+                                            <a href="" class="btn custom-btn"><span>Explore</span></a>
+                                            <div class="d-flex align-items-center gap-3">
+                                                <button class="arrow-btn slick-prev-custom" aria-label="Previous"><img
+                                                src="assets/images/left-arrow.svg" alt=""></button>
+                                                <span class="slide-counter">04/04</span>
+                                                <button class="arrow-btn slick-next-custom" aria-label="Next"><img
+                                                        src="assets/images/right-arrow.svg" alt=""></button>
+                                            </div>
+                                            
+                                        </div>
+                                    </div>
+
+                                    
+                                </div>
+                            </div>
+
+                        </div><!-- /main-slider -->
+                        <div class="dots-wrap"></div>
+                    </div><!-- /slider-section -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ══════════════ FOOTER ══════════════ -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row w-100 justify-content-between">
+                <!-- Brand -->
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <a href="">
+                        <img src="assets/images/logo.svg" alt="logo">
+                       </a>
+                    </div>
+                    <p class="sub-text">Lorem ipsum dolor sit amet,
+                        consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                    <div class="footer-social mt-3">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-6">
+                    <h6 class="footer-title">Quick Links</h6>
+                    <ul class="list-unstyled footer-link d-flex flex-column gap-2">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Plant Types <img src="assets/images/polygon.svg" alt=""></a></li>
+                        <li><a href="#">More</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+                <!-- Newsletter -->
+                <div class="col-lg-4">
+                    <h6 class="footer-title">For Every Updates
+                    </h6>
+                    <div class="subscribe-wrapper">
+                        <form class="subscribe-form">
+                            <input type="email" placeholder="Enter Email..." required>
+                            <button type="submit">SUBSCRIBE</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <!-- Bottom bar -->
+            <div class="d-flex flex-wrap justify-content-between copy-wrapper align-items-center pt-3 gap-2">
+                <ul class="social-link">
+                    <li><a href="#">FB</a></li>
+                    <li><a href="#">TW</a></li>
+                    <li><a href="#">LI</a></li>
+                </ul>
+                <p class="mb-0 copy-text">Planto © All right reserve</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <!--------------Footer Link-------------------->
+
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/slick.js"></script>
+    <script src="assets/js/popper.js"></script>
+    <script src="assets/js/custom.js"></script>
+    
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.9.0/firebase-app.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  const firebaseConfig = {
+    apiKey: "AIzaSyB1Xog3ZnVWbWu_RRNlz3jh7bTTsEpFF8k",
+    authDomain: "planto-2b64b.firebaseapp.com",
+    projectId: "planto-2b64b",
+    storageBucket: "planto-2b64b.firebasestorage.app",
+    messagingSenderId: "644216291205",
+    appId: "1:644216291205:web:1877b81c4b33ce51448eec"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+</script>
+</body>
+</html>
